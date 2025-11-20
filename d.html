@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sign In</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #4a90e2, #145388);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        background: #fff;
+        padding: 30px 40px;
+        border-radius: 10px;
+        width: 350px;
+        box-shadow: 0px 5px 25px rgba(0,0,0,0.2);
+        animation: fadeIn 0.7s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(15px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        margin-bottom: 15px;
+    }
+
+    .input-group label {
+        font-size: 14px;
+        display: block;
+        margin-bottom: 5px;
+        color: #333;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #bbb;
+        border-radius: 5px;
+        font-size: 14px;
+        transition: 0.3s ease;
+    }
+
+    .input-group input:focus {
+        border-color: #4a90e2;
+        outline: none;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 10px;
+        background: #4a90e2;
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #3b7bc0;
+    }
+
+    .error {
+        margin-top: 10px;
+        color: red;
+        font-size: 14px;
+        text-align: center;
+        display: none;
+    }
+
+    .success {
+        margin-top: 10px;
+        color: green;
+        font-size: 14px;
+        text-align: center;
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Sign In</h2>
+
+    <div class="input-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+    </div>
+
+    <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required />
+    </div>
+
+    <button class="btn" onclick="login()">Sign In</button>
+
+    <p class="error" id="errorMsg">Invalid email or password.</p>
+    <p class="success" id="successMsg">Login successful!</p>
+</div>
+
+<script src="jsa.js">
+    
+</script>
+
+</body>
+</html>
